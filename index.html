@@ -20,7 +20,22 @@ a{color:#1d2a5b}a:hover{color:#121b3d}
 @keyframes rn{0%,60%{opacity:1}62%,100%{opacity:0}}
 @keyframes jp{0%,60%{opacity:0}62%,100%{opacity:1}}
 @keyframes run{0%{opacity:1;transform:translate(0,0)}62%{opacity:1;transform:translate(430px,0)}80%{opacity:1;transform:translate(580px,-80px) scale(.85)}96%{opacity:1;transform:translate(680px,40px) scale(.6)}100%{opacity:0;transform:translate(690px,60px) scale(.55)}}
-@media (max-width: 640px){section{padding-left:20px!important;padding-right:20px!important}h1{font-size:27px!important}h2{font-size:23px!important}header nav{display:none!important}.band{height:220px!important}.chara-side{display:none!important}#about{padding-top:88px!important}#contact{padding-top:72px!important}}
+@media (max-width: 640px){section{padding-left:20px!important;padding-right:20px!important}h1{font-size:27px!important}h2{font-size:23px!important}header nav{display:none!important}.band{height:220px!important}.chara-side{display:none!important}#about{padding-top:88px!important}#contact{padding-top:72px!important}
+#top,#service,#flow{position:relative;overflow:hidden}
+#top::before,#service::before,#flow::before{content:'';position:absolute;inset:0;background-size:cover;background-position:center;opacity:.14;pointer-events:none}
+#top::before{background-image:url(assets/work.jpg)}
+#service::before{background-image:url(assets/course.jpeg)}
+#flow::before{background-image:url(assets/meeting.jpg)}
+#top>div,#service>div,#flow>div{position:relative;z-index:1}
+.hero-photo,.band,.flow-photo{display:none!important}
+h1{font-size:clamp(21px,6.4vw,30px)!important;line-height:1.7!important}
+h1 br{display:none}
+#top{padding-top:56px!important;padding-bottom:64px!important}
+.about-photo{flex:0 0 auto!important;width:60%;margin-left:auto;margin-bottom:24px}
+.swing-chara{left:-140px!important;bottom:-40px!important}
+.swing-chara img{width:250px!important;height:126px!important}
+#about p{font-size:clamp(13.5px,3.7vw,15px)}
+.shoulder-done{opacity:1!important;transition:none!important}}
 </style>
 
 </head>
@@ -52,7 +67,7 @@ a{color:#1d2a5b}a:hover{color:#121b3d}
 <div style="height: 8px"></div>
 <a href="https://lin.ee/YnzlOTr" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 32px; border-radius: 999px; background: #06c755; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 4px 0 #04913e">LINEで無料相談する</a>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; position: relative; padding: 0 0 24px 0">
+<div class="hero-photo" style="flex: 1 1 420px; min-width: 0; position: relative; padding: 0 0 24px 0">
 <img src="assets/work.jpg" alt="PCで作業する冨安 貴竜" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 62% 50%; display: block; border: 8px solid #ffffff; border-radius: 18px; box-shadow: 0 6px 20px rgba(29,42,91,0.12); transform: rotate(1.5deg); box-sizing: border-box">
 <picture class="chara-side" style="position: absolute; right: -30px; bottom: -36px"><source media="(prefers-reduced-motion: reduce)" srcset="assets/wave-still.png"><img src="assets/wave.webp" alt="" style="width: 108px; height: 180px; display: block"></picture>
 </div>
@@ -61,9 +76,9 @@ a{color:#1d2a5b}a:hover{color:#121b3d}
 
 <section id="about" style="background: #ffffff; padding: 88px 20px 110px; position: relative; overflow: hidden">
 <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
-<div style="flex: 0 1 300px; min-width: 0; position: relative">
+<div class="about-photo" style="flex: 0 1 300px; min-width: 0; position: relative">
 <img src="assets/profile-up.jpg" alt="冨安 貴竜" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border: 8px solid #ffffff; border-radius: 18px; box-shadow: 0 6px 20px rgba(29,42,91,0.14); transform: rotate(-2deg); box-sizing: border-box">
-<picture class="chara-side" style="position: absolute; left: -72px; bottom: -58px; z-index: 2"><source media="(prefers-reduced-motion: reduce)" srcset="assets/swingball3-still.png"><img src="assets/swingball3.webp" alt="" style="width: 320px; height: 190px; display: block"></picture>
+<picture class="swing-chara" style="position: absolute; left: -50px; bottom: -58px; z-index: 2"><source media="(prefers-reduced-motion: reduce)" srcset="assets/swingball4-still.png"><img src="assets/swingball4.webp" alt="" style="width: 376px; height: 190px; display: block"></picture>
 </div>
 <div style="flex: 999 1 420px; min-width: 0">
 <h2 style="margin: 0 0 22px; font-size: 30px; font-weight: 900; color: #1d2a5b"><span class="mk">はじめまして</span></h2>
@@ -109,7 +124,7 @@ a{color:#1d2a5b}a:hover{color:#121b3d}
 <li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #7cc242; color: #ffffff; font-weight: 900; display: flex; align-items: center; justify-content: center">5</span><div><b style="font-weight: 900">運用サポート</b><br><span style="color: #4a4c53; font-size: 15px">使い始めてからの困りごとにも対応します。</span></div></li>
 </ol>
 </div>
-<img src="assets/meeting.jpg" alt="打ち合わせの様子" style="flex: 1 1 400px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 30% 50%; display: block; border: 8px solid #ffffff; border-radius: 18px; box-shadow: 0 6px 20px rgba(29,42,91,0.14); transform: rotate(1.5deg); box-sizing: border-box">
+<img class="flow-photo" src="assets/meeting.jpg" alt="打ち合わせの様子" style="flex: 1 1 400px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 30% 50%; display: block; border: 8px solid #ffffff; border-radius: 18px; box-shadow: 0 6px 20px rgba(29,42,91,0.14); transform: rotate(1.5deg); box-sizing: border-box">
 </div>
 </section>
 
@@ -161,7 +176,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     const v = document.querySelector('video.shoulder'); const r = document.querySelector('.runner'); const e0 = document.querySelector('.shoulder-empty'); const dn = document.querySelector('.shoulder-done');
     if (!v || !r || !e0) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { if (dn) dn.style.opacity = '1'; return; }
+    if (window.matchMedia && (window.matchMedia('(prefers-reduced-motion: reduce)').matches || window.matchMedia('(max-width: 640px)').matches)) { if (dn) dn.style.opacity = '1'; return; }
     const cycle = () => {
       v.pause(); e0.style.visibility = 'visible'; if (dn) { dn.style.transition = 'none'; dn.style.opacity = '0'; void dn.offsetWidth; dn.style.transition = ''; } try { v.currentTime = 0; } catch (e) {}
       r.classList.remove('go'); void r.offsetWidth;
