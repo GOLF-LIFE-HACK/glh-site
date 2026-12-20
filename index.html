@@ -28,8 +28,7 @@ a{color:#1d2a5b}a:hover{color:#121b3d}
 #flow::before{background-image:url(assets/meeting.jpg)}
 #top>div,#service>div,#flow>div{position:relative;z-index:1}
 .hero-photo,.band,.flow-photo{display:none!important}
-h1{font-size:clamp(21px,6.4vw,30px)!important;line-height:1.7!important}
-h1 br{display:none}
+h1{font-size:min(30px,calc((100vw - 40px) / 14.8))!important;line-height:1.7!important;word-break:normal!important;white-space:nowrap}
 #top{padding-top:56px!important;padding-bottom:64px!important}
 .about-photo{flex:0 0 auto!important;width:60%;margin-left:auto;margin-bottom:24px}
 .swing-chara{left:-140px!important;bottom:-40px!important}
